@@ -1,333 +1,418 @@
-  .container{
-      width: 100%;
-      max-width: 1240px;
-      padding-left: 20px;
-      padding-right: 20px;    
-      margin: auto;
-      text-align: center;
-  }
-  *{
-      margin: 0;
-      padding:0;
-      overflow-x: hidden;
-      box-sizing: border-box;
+*{
+    box-sizing: border-box;
 
-  }
-  .headerWrapper{
-    margin-top: 15px;
-  }
-
-  .logo {
-      position: relative;
-      width: 100%;
-      height: 70px;
-      border-bottom: solid ;
-      border-color: lightgray;
-      
-
-  }
-  .logo a{
-      position: absolute;
-      text-decoration: none ;
-      color: gray;
-      font-size: large;
-      left: 0;
-
-  }
-  .hamburger{
-    display: none;
-    position: absolute;
-    right: 10px;
-    top: 0;
-    font-size: 60px;
-  }
-  .nav ul li a {
-  text-decoration: none;
-  color: gray;
-  font-size: 18px;
-
-  }
-  .nav ul{
-    font-size: larger;
-    color: gray;
-    text-align: center;
-
-    padding: 10px;
-  }
-  .nav ul li a:hover{
-    color: black;
-  }
-  .nav ul li{
-  display: inline;
-  margin: 5px 20px;
-  }
-  .nav ul li:nth-child(12th){
-    margin-right: 0px;
-  }
-  .nav ul li:nth-child(1th){
-    margin-left: 0px;
-  }
-
-
-
-
-
-
-
-
-  .banner{
-      width: 100%;
-      height: auto;
-      background-color: #343a40;
-      border-radius: 5px;
-      margin-top: 20px;
-      color: white;
-      text-align: left;
-      padding-left: 40px;
-      padding-top: 40px;
-      padding-bottom: 20px;
-      
-  }
-  .banner h1{
-    font-style: italic;
-      font-size: 46px;
-  }
-  .banner p{
-      margin-top: 5px;
-      font-size: larger;
-      color:#d1d1d1 ;
-  }
-  .banner h3{
-      margin-top: 15px;
-  }
-
-  .card-wrapper {
-     
-    margin-top: 20px;
-    overflow: hidden; 
+}
+.container{
     width: 100%;
+    max-width: 1240px;
+    padding: 0px 20px;
+    margin: auto;
+}
+
+/* common */
+
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration:underline;
+}
+ul{
+    list-style-type: none;
+}
+
+/* header */
+
+   /* logo */
+
+.logo{
+    position: relative;
+    border-bottom: 1px solid lightgray;
+
+}
+.logo a{
+    position: absolute;
+    top: 13px;
+    color: gray;
+    font-size: 17px;
+}
+.logo .logo-text{
+    display: block;
+    text-align: center;
+    font-size: 40px;
+    color: #353a3f;
+    font-weight: bolder;
+    margin: 10px 0px;
+}
+     
+      /* navbar */
+
+nav ul {
+text-align: center;    
+
+}
+
+nav ul li{
+    display: inline-block;
+}
+nav ul li a{
+    text-align: center;
+    display: block;
+    font-size: larger;
+    padding: 7px 15px;
+    color: gray;
+
+
+}
+nav ul li a:hover {
+    background-color: lightgray;
+    border-radius: 10px;
+    color: black;
+}
+nav ul:first-child{
+    padding-left: 0;
+}
+nav ul:last-child{
+    padding-right: 0;
+}
+
+
+
+.hamburger{
+    position: absolute;
+    top: -7px;
+    right: 0;
+    font-size: 55px;
+    display: none;
+}
+
+
+
+
+
+
+
+/* main */
+
+
+    /* banner */
+    .banner{
+        background-color: #353a3f;
+        padding:40px ;
+        border-radius: 7px;
+        color: white;
     }
-  
+    .banner h1{
+        font-size: 50px;
+        font-style: italic;
+
+    }
+    .banner p{
+        color: #d1d1d1;
+        font-size: 21px;
+    }
+    .banner a{
+        font-size: 20px;
+        color: white;
+        font-weight: bold;
+    }
+   
+
+
+    /* Cards */
+
+
+
+    .card-wrapper{
+        margin:20px 0px ;
+        clear: both;
+        float: left;
+    }
+
+    .card{
+        position: relative;
+        display: inline-block;
+        overflow: hidden;
+        width: 49%;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        margin-top: 5px;
+
+
+    }
+
+    .card:nth-child(odd) {
+        float: left;
+    }
+    .card:nth-child(odd) span {
+        color: blue;
+    }
+    .card:nth-child(even) {
+        float: right;
+    }
+    .card:nth-child(even) span {
+        color: red;
+    }
     
-    .card {
-      float: left;
-      border-radius: 7px;
-      width: 48%; 
-      background-color: #f9f9f9;
-      border: 1px solid #ddd;
-      min-height: 150px;
-      margin-bottom: 20px;
+
+
+    .card-content{
+        float: left;
+        padding: 25px;
+        width: 65%;
+    }
+    .card-thumbnail{
+        display: block;
+        background-color: #57595d;
+        width:30%;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        text-align: center;
+        font-size: large;
+        color: white;
+        
 
     }
-    .card1{
-      margin-right: 4%;
+
+   
+
+    .card-thumbnail p{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        margin: 0;
+        transform: translate(-50%, -50%);
 
     }
-
     
-    .card-content {
-      float: left;
-      text-align: left;
-      width: 75%;
-      padding: 20px;
-      box-sizing: border-box;
-    }
-    
-    .card-content a:hover{
-      text-decoration:underline ;
+    .card-content h4{
+        margin: 0;
+        font-weight: bolder;
     }
 
-    .card-thumbnail {
-      float: left;
-      width: 25%;
-      height: 240px;
-      background-color: #5d5f61;
-      color: white;
-      font-weight: bold;
-      padding-top: 90px;
-    }
     .card-content a{
-      margin-top: 15px;
-      text-decoration: none;
-      font-size: large;
-    }
-
-    .card-content h3{
-      margin-top: 10px;
-      font-size: x-large;
-    }
-    .card-content p{
-      margin-top: 10px;
-      margin-bottom: 20px;
-    }
-
-    .card1 h4{
-      color: blue;
-    }
-    .card2 h4{
-      color: red;
-    }
-    
-    article{
-      width: 100%;
-      text-align: left;
-      margin-top: 20px;
-
-    }
-    .Content{
-      float: left;
-      padding-left: 20px;
-      width: 69%;
-      margin-bottom: 50px;
-
-    }
-    .main-Content{
-      border-top: 1px solid #ccc0c0 ;
-      border-bottom: 1px solid #ccc0c0 ;
-      padding-top: 10px;
-      padding-bottom: 20px;
-      margin-bottom: 20px;
-      margin-top: 10px;
-    }
-    .Content h3{
-      font-size: 30px;
-      font-style: italic;
+        font-size: large;
       }
-
-    .Content h2{
-      margin-top: 10px;
-      font-size: 45px;
-      margin-bottom: 5px;
-    }
-    .Content h4{
-      margin-bottom: 10px;
-      color: gray;
-      font-weight: lighter;
-  }
-    .Content p{
-      font-size: larger;
-    }
-
-
-
-
-
-
-
-
-
-    .SideBar{
-      float: left;
-      width: 29%;
-      padding-left: 20px;
-
-    }
-    .SideBar .about{
-      
-      margin: 5px;
-      padding: 15px;
-      background-color: lightgray;
-      border-radius: 5px;
-      margin-bottom: 20px;
-    }
-    .SideBar h2{
-      margin-bottom: 10px;
-    }
-    .SideBar ul li {
-      margin-bottom: 7px;
-      color: blue;
-    }
-
-    .socialLinks{
-    margin-top: 30px;
-    }
-
-
-
-
-
   
-
-
-
-
-    @media (max-width: 700px) {
-      .card {
-        width: 100%;
+      .card-content h2{
+        margin-bottom: 10px;
+        margin-top: 7px;
+        font-size: 26px;
       }
-    
-      .card-content,
-      .card-thumbnail {
-        width: 100%;
+      .card-content p{
+        margin-top: 7px;
+        margin-bottom: 20px;
       }
-    
-      .card-thumbnail {
-        padding: 90px;
-        height: auto;
-
+     
+      .card-content small{
+        font-size: medium;
+        color: gray;
+        margin-bottom: 10px;
       }
-      article{
-          text-align: center;
 
+
+
+   
+
+
+/* middle section */
+
+.middle{
+    margin-top:20px;
+    line-height: 1.5em;
+
+}
+
+      /* Article */
+     
+
+      .Content{
+        width: 70%;
+        float: left;
+        margin-top: 10px;
       }
-      article .SideBar{
-          width: 100%;
-          text-align: center;
-          padding-left: 0px;
 
+
+      .main-Content{
+        border-top: 1px solid #ccc0c0 ;
+        border-bottom: 1px solid #ccc0c0 ;
+        padding-bottom: 10px;
+        margin-bottom: 15px;
+        margin-top: 10px;
       }
-      article .Content{
-          margin-top: 20px;
-          width: 100%;
-          padding-left: 0px;
+      .sub-Content{
+        margin-bottom: 40px;
+      }
 
+
+
+      .Content h3{
+        font-size: 30px;
+        font-style: italic;
+        margin-top: 0;
+        }
+  
+      .Content h4{
+        font-size: 45px;
+        margin:15px 0 20px 0;
+      }
+      .Content h5{
+        color: gray;
+        font-weight: lighter;
+        font-size: larger;
+        margin: 5px 0px;
+    }
+      .Content p{
+        font-size: larger;
+        margin: 20px 0px ;
+      }
+
+
+
+      /* sidebar */
+      .SideBar{
+        float: right;
+        width: 29%;
+        padding-left: 20px;
+  
       }
       .SideBar .about{
-          margin-top: 50px;
+        margin: 5px;
+        padding: 15px;
+        background-color: #f9f9fb;
+        border-radius: 5px;
+        margin-bottom: 20px;
       }
-      
 
-  .nav{
-    display:none;
-    position: absolute;
-    right: 0px;
-    background-color: white;
-    width: 40%;
-    position: absolute;
-  }
-
-  .nav ul li {
-    width: 100%;
-  float: left;
-  margin: 10px;
-  padding-top:5px;
-  padding-bottom: 5px;
-  }
-  .hamburger{
-    display: block;
-    
-
-  }
-  .Content{
-    padding-left: 0px;
+      .SideBar ul {
+        margin: 0;
+        padding: 0;
+      }
 
 
-  }
+      .SideBar h6{
+        margin: 0;
+        margin-bottom: 10px;
+        font-size: x-large;
+        font-style: italic;
+      }
+      .SideBar ul li {
+        margin-bottom: 2px;
+        color: blue;
+      }
+      .SideBar ul li a{
+        display: block;
+        font-size: 17px;
+      }
 
-
-  .nav ul li :hover{
-    border-top: 1px solid lightblue;
-    border-bottom:1px solid lightblue ;
   
-  }
+      .socialLinks{
+
+      margin-top: 20px;
+      }
+
+      .clearfix:after {
+        visibility: hidden;
+        display: block;
+        font-size: 0;
+        content: " ";
+        clear: both;
+        height: 0;
+      }
+      .clearfix { display: inline-block; }
+      /* start commented backslash hack \*/
+      * html .clearfix { height: 1%; }
+      .clearfix { display: block; }
 
 
-  #nav-toggle:checked + .hamburger + .nav  {
-    display: block;
+
+
+      @media (max-width:768px){
+      
+        .logo{
+            border: none;
+        }
+        .logo-text {
+            margin: 5px 0;
+        }
+        
+        .banner{
+            padding: 20px;
+        }
+        .banner h1{
+            font-size: 35px;
+        }
+        .banner p{
+            font-size: 20px;
+        }
+
+        .card{
+            width:100%;
+        }
+        .card-content{
+            padding:15px;
+
+        }
+        .Content{
+            width: 100%;
+            text-align: center;
+        }
+        .SideBar{
+            width: 100%;
+            text-align: center;
+            padding-left: 0;
+          }
+        
+
+
+
+
+      }
+
+
+      @media (max-width:1132px){
+
+        nav ul li a{
+            padding: 7px 10px;
+
+        }
+
+
+      }
     
-  }
+
+      @media (max-width:1024px){
+
+        .hamburger{
+            display: block;
+        }
+        .hamburger:hover  + nav{
+            display: block;
+
+        }
+        nav  {
+            display: none;
+            background-color: white;
+            position: absolute;
+            min-width: 150px;
+            right: 0;
+            top: 45px;
+            z-index: 1;
+            border-radius: 10px;
+            transition: 0.9s ease-in;
+            border: 1px solid;
+
+        }
+        .nav:hover{
+            display: block;
+        }
+
+        .nav ul li{
+            display: block;
+        }
 
 
 
-    }
-    
+      }
